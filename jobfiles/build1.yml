@@ -3,7 +3,7 @@ metadata:
   description: BuildType for building nuxt applications using Nuxt v4
   logo: https://icon.icepanel.io/Technology/svg/Nuxt-JS.svg
 inputs:
-  - name: GREETING
+  GREETING:
     default: hello
     description: a welcoming greeting to say hello
 jobs:
