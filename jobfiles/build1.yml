@@ -14,4 +14,4 @@ jobs:
       - run: echo how
       - run: echo are
       - run: echo you?
-      - run: echo ${{ input.GREETING }}
+      - run: echo ${{ inputs.GREETING }}
