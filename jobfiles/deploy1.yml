@@ -3,7 +3,7 @@ metadata:
   description: This is an incredible ecs deployment deploy type for deploying ecs the most ecs way!
   logo: https://icon.icepanel.io/Technology/png-shadow-512/AWS.png
 environment-fields:
-  - name: CLUSTER
+  CLUSTER:
     type: select
     description: the cluster where to deploy the application
     options:
